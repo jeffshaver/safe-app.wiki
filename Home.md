@@ -23,7 +23,7 @@ npm install -g gulp
 ```
 // config.js
 module.exports = {
-  hotModuleReloadUri: 'safe-framework-<username>.c9users.io',
+  hotModuleReloadUri: 'safe-app-<username>.c9users.io',
   port: process.env.PORT
 }
 ```
