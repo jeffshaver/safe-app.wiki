@@ -12,9 +12,6 @@ nvm alias default v5.5.0
 ```bash
 # From the base directory
 npm install
-# Change to the examples directory
-cd examples
-npm install
 ```
 
 ## Install Gulp
