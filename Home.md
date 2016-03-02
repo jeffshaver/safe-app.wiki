@@ -14,9 +14,9 @@ nvm alias default v5.7.0
 npm install
 ```
 
-## Install Gulp
+## Install Webpack
 ```bash
-npm install -g gulp
+npm install -g webpack
 ```
 
 ## Create a config file
@@ -24,13 +24,15 @@ npm install -g gulp
 // config.js
 module.exports = {
   hotModuleReloadUri: 'safe-app-<username>.c9users.io',
-  port: process.env.PORT
+  domain: safe-app-<username>.c9users.io,
+  port: process.env.PORT,
+  protocol: 'https'
 }
 ```
 
 * Run this:
 ```bash
-gulp watch
+npm run dev-server
 ```
 
 ## Having .jsx files open with JSX syntax highlighting
