@@ -24,7 +24,7 @@ npm install -g webpack
 // config.js
 module.exports = {
   hotModuleReloadUri: 'safe-app-<username>.c9users.io',
-  domain: safe-app-<username>.c9users.io,
+  domain: 'safe-app-<username>.c9users.io',
   port: process.env.PORT,
   protocol: 'https'
 }
