@@ -1,0 +1,1 @@
+Do not put anything here. Instead use the wiki page on [the safe-framework wiki](https://github.com/jeffshaver/safe-framework/wiki/Helpful-Links)
