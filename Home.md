@@ -1,11 +1,11 @@
 # Setting up Cloud 9
 
 ## Updating Node/NPM
-We should keep our install of nodejs up-to-date. As of this writing, the latest version if `v5.5.0`.
+We should keep our install of nodejs up-to-date. As of March 22, 2016, the latest version is `v5.9.0`.
 
 ```bash
-nvm install v5.7.0
-nvm alias default v5.7.0
+nvm install v5.9.0
+nvm alias default v5.9.0
 ```
 
 ## Install node modules
