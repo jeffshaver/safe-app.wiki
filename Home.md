@@ -24,6 +24,8 @@ npm install -g webpack
 // config.js
 module.exports = {
   apiUri: 'https://safe-app-<username>.c9users.io/api',
+  bannerText: '',
+  disabledRoutes: [],
   hotModuleReloadUri: 'safe-app-<username>.c9users.io',
   domain: 'safe-app-<username>.c9users.io',
   port: process.env.PORT,
