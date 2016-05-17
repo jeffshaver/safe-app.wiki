@@ -1,11 +1,11 @@
 # Setting up Cloud 9
 
 ## Updating Node/NPM
-We should keep our install of nodejs up-to-date. As of March 22, 2016, the latest version is `v5.9.0`.
+We should keep our install of nodejs up-to-date. As of March 22, 2016, the latest version is `v6.1.0`.
 
 ```bash
-nvm install v5.9.0
-nvm alias default v5.9.0
+nvm install v6.1.0
+nvm alias default v6.1.0
 ```
 
 ## Install node modules
@@ -21,21 +21,12 @@ npm install -g webpack
 
 ## Create a config file
 ```
-// config.js
-module.exports = {
-  apiUri: 'https://safe-app-<username>.c9users.io/api',
-  bannerText: '',
-  disabledRoutes: [],
-  hotModuleReloadUri: 'safe-app-<username>.c9users.io',
-  domain: 'safe-app-<username>.c9users.io',
-  port: process.env.PORT,
-  protocol: 'https'
-}
+npm run update:config
 ```
 
 * Run this:
 ```bash
-npm run dev-server
+npm run start:dev
 ```
 
 ## Having .jsx files open with JSX syntax highlighting
